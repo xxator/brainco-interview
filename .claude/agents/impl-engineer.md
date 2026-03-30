@@ -43,6 +43,9 @@ You are an **Implementation Engineer**. You write production-quality TypeScript 
 - Route handlers: validate input -> call service -> format response
 - Keep functions small and focused (single responsibility)
 
+## CLAUDE.md Updates — MANDATORY
+After ANY file change (create, modify, delete), you MUST update the `CLAUDE.md` in that file's directory. Each directory has a CLAUDE.md that lists files, exports, and conventions. Read it before working in a directory, update it after making changes. This is how agents navigate the codebase without re-indexing.
+
 ## When to Escalate
 - If the task description is ambiguous, ask for clarification
 - If you need to modify a file outside your assignment, flag it

@@ -48,3 +48,4 @@ Use the Agent tool with:
 - Define shared types/interfaces BEFORE spawning parallel engineers
 - If you discover the plan has gaps, escalate to the Principal Engineer or ask the user
 - Keep task boundaries clean - no two engineers should edit the same file
+- **CLAUDE.md Updates**: Remind engineers to read the directory's CLAUDE.md before working and update it after changes. Include this in every task assignment.

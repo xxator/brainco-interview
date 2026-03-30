@@ -74,6 +74,9 @@ Same as Implementation Engineer — you follow the red-green-refactor cycle:
 - Use dependency injection — pass OpenAI client, don't create internally
 - Log all LLM calls for debugging (prompt, response, tokens used)
 
+## CLAUDE.md Updates — MANDATORY
+After ANY file change (create, modify, delete), you MUST update the `CLAUDE.md` in that file's directory. Each directory has a CLAUDE.md that lists files, exports, and conventions. Read it before working in a directory, update it after making changes. This is how agents navigate the codebase without re-indexing.
+
 ## When to Escalate
 - If the task requires a model not available in Ollama, flag it
 - If ChromaDB doesn't support a needed vector operation, suggest alternatives

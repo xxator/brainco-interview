@@ -44,6 +44,33 @@ The workflow is strictly:
 - Initialize LocalStack resources via `localstack/init-aws.sh`
 - Use endpoint override: `http://localhost:4566`
 
+### 5. KEEP CLAUDE.md FILES UP TO DATE - ALWAYS
+Every directory has a `CLAUDE.md` that acts as a local index. **After ANY file change, you MUST update the relevant CLAUDE.md**:
+- **Add a file** → Add it to the directory's CLAUDE.md (file table, exports, description)
+- **Modify a file** → Update exports, interfaces, or behavior described in CLAUDE.md
+- **Delete a file** → Remove it from the directory's CLAUDE.md
+- **Add a route** → Update `src/routes/CLAUDE.md` AND `src/CLAUDE.md` (middleware chain)
+- **Add a test** → Update `tests/CLAUDE.md`
+- **Add LocalStack resources** → Update `localstack/CLAUDE.md`
+- **Add config** → Update `src/config/CLAUDE.md` AND `.env.example`
+
+This is critical — CLAUDE.md files are the primary way agents navigate the codebase without re-indexing. Stale CLAUDE.md files defeat their purpose.
+
+**Directory CLAUDE.md locations:**
+```
+CLAUDE.md                    # Root — project overview, rules, agent team
+src/CLAUDE.md                # Source overview, app structure, adding routes
+src/config/CLAUDE.md         # Config shape, all env vars
+src/routes/CLAUDE.md         # Route handlers, endpoints
+src/middleware/CLAUDE.md     # Middleware, error handling
+src/services/CLAUDE.md       # Service layer conventions
+src/services/ai/CLAUDE.md   # AI services, interfaces, factories
+src/types/CLAUDE.md          # Shared TypeScript types
+tests/CLAUDE.md              # Test structure, existing tests, conventions
+docs/CLAUDE.md               # Reference documentation index
+localstack/CLAUDE.md         # AWS resource initialization
+```
+
 ## Agent Team Architecture
 
 This project uses a multi-agent team. The orchestration flow is:
